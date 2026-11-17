@@ -1,0 +1,10 @@
+nombre:Frixon
+edad:18
+direccion:Via
+Cedula:0102030405
+celular:0937231221
+Nombre: Victor
+edad: 45
+direccion: via
+cedula: 0167283921
+celular: 0904567823

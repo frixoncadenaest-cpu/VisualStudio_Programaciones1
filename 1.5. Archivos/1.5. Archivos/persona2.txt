@@ -1,0 +1,5 @@
+Nombre: Frixon
+Edad: 18
+Direccion: Via ochoa Leon
+Cedula: 0102030405
+Celular: 0961782354

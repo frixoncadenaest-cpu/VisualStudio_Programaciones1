@@ -1,0 +1,37 @@
+------PERSONA1-------
+nombre:Frixon
+edad:18
+direccion:Via
+Cedula:0102030405
+celular:0937233245
+------PERSONA2-------
+nombre:David
+edad:22
+direccion:Via
+Cedula:0102032343
+celular:0937235637
+------PERSONA3-------
+nombre:Raul
+edad:24
+direccion:Via
+Cedula:0102030678
+celular:0937274834
+------PERSONA4-------
+nombre:Josue
+edad:18
+direccion:Via
+Cedula:0102039568
+celular:0937269305
+------PERSONA5-------
+nombre:Maria
+edad:19
+direccion:Via
+Cedula:0102067839
+celular:0937212345
+
+------PERSONA6-------
+nombre: Maria
+edad: 19
+direccion: Via
+Cedula: 0102067839
+celular: 0937212345
